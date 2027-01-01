@@ -13,6 +13,10 @@
 **A hands-on project covering student, sales and employee datasets**
 
 
+Explin video Link:
+
+Repositories Link :https://github.com/ayushjivani082/excel_pr.1-Fundamental-Booster/tree/9327e3c4867a84a3bdcbf456a030e34ec2a60671/excel_1.fundamental%20Booster
+
 
 
 ![Microsoft
