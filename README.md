@@ -158,8 +158,7 @@ GitHub: [ayushjivani082](https://github.com/ayushjivani082)
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
-### ✨ LEARN • PRACTISE • ANALYSE • IMPROVE
+
 
 *My practical journey with Microsoft Excel and Data Analysis.*
 :::
