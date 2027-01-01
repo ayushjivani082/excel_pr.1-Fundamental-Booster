@@ -2,7 +2,8 @@
 [README_Excel_Fundamental_Booster.md](https://github.com/user-attachments/files/37071846/README_Excel_Fundamental_Booster.md)
 
 
-::: {align="center"}
+
+
 
 # ⚡ EXCEL FUNDAMENTAL BOOSTER
 
