@@ -1,114 +1,163 @@
-[README.md](https://github.com/user-attachments/files/37071794/README.md)
+
+[README_Excel_Fundamental_Booster.md](https://github.com/user-attachments/files/37071846/README_Excel_Fundamental_Booster.md)
 
 
-# excel_pr.1-Fundamental-Booster
+::: {align="center"}
+
+# ⚡ EXCEL FUNDAMENTAL BOOSTER
+
+### 📊 Practical Excel Formulas & Data Analysis Project
 
 
+**A hands-on project covering student, sales and employee datasets**
 
-### Practical Excel Formulas & Data Analysis Project
+`<br>`{=html}
 
-**Created By:** Ayush Jivani\
-**Tool:** Microsoft Excel
+![Microsoft
+Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Data
+Analysis](https://img.shields.io/badge/Data_Analysis-0A66C2?style=for-the-badge)
+![Project](https://img.shields.io/badge/Project-Completed-2EA44F?style=for-the-badge)
 
-------------------------------------------------------------------------
-
-## 1. Project Overview
-
-Excel Fundamental Booster is my practical Excel project in which I
-worked with three datasets: Students Grade, Sales Data and Employee
-Data.
-
-
-I used different Excel formulas and functions to calculate values,
-analyze records and search for specific information.
-
-
-
-## 2. Work Completed
-
-
-### Sheet 1 -- Project Instructions
-
-Used this sheet to understand the project requirements and tasks for the
-three datasets.
-
-
-### Sheet 2 -- Students Grade
-
-**Work performed:** - Student ID and student name records. - Math,
-Science and English marks. - Total marks calculation. - Average marks
-calculation. - Grade calculation. - Math and Science score condition. -
-First name extraction. - Uppercase and lowercase name conversion. -
-Student records filtering. - Student ID search. - Student name search
-using VLOOKUP.
-
-
-### Sheet 3 -- Sales Data
-
-**Work performed:** - Salesperson and sales amount records. - Date
-management. - Discount percentage calculation. - Final price
-calculation. - Discount eligibility. - GST calculation at 18%. - Total
-sales calculation. - Region and product-based sales analysis. - Sales ID
-search. - Product price lookup. - Salesperson lookup. - Sales value
-using INDEX and MATCH. - Sales amount lookup using HLOOKUP. - Position
-search using MATCH. - Total sales using INDIRECT. - Number of rows
-calculation. - Sum of first N sales. - Days between first and last
-sale. - Average sales amount. - ROUND calculation.
-
-
-### Sheet 4 -- Employee Data
-
-**Work performed:** - Employee ID and name records. - Department
-information. - Salary records. - Joining date. - Years of service
-calculation. - Employee ID search. - Salary lookup using VLOOKUP. -
-Employee details using INDEX and MATCH. - Department and column
-information lookup.
-
-
-## 3. Excel Formulas & Functions Used
-
-  No.   Formula / Function   Purpose
-  ----- -------------------- -----------------------------
-  1     SUM                  Total calculation
-  2     AVERAGE              Average calculation
-  3     IF                   Conditional results
-  4     COUNTIF              Conditional counting
-  5     SUMIF                Conditional sum
-  6     VLOOKUP              Vertical data lookup
-  7     HLOOKUP              Horizontal data lookup
-  8     INDEX                Retrieve data by position
-  9     MATCH                Find data position
-  10    INDIRECT             Reference cells dynamically
-  11    ROUND                Round numerical values
-  12    LEFT                 Extract first characters
-  13    UPPER                Convert text to uppercase
-  14    LOWER                Convert text to lowercase
-
-
-## 4. Project Learning
-
-During this project, I learned how to:
-
--   Work with multiple Excel worksheets.
--   Apply formulas to different datasets.
--   Perform calculations and conditional analysis.
--   Search and retrieve records using lookup functions.
--   Handle student, sales and employee information.
--   Use Excel functions for practical data analysis.
-
-
-## 5. Project Summary
-
-This project helped me develop practical knowledge of Microsoft Excel
-and understand how different formulas and functions can be applied to
-real-world datasets.
-
-
-**Project Status:** Completed
+**Created by Ayush Jivani**
+:::
 
 ------------------------------------------------------------------------
 
+## 📌 About This Project
 
-**Created By: Ayush Jivani**
+**Excel Fundamental Booster** is a practical project created to
+strengthen my Microsoft Excel skills. I worked with three datasets and
+applied Excel formulas to calculate values, check conditions, search
+records and analyze information.
 
-*Excel Practice \| Formula Implementation \| Data Analysis*
+The workbook contains four sheets: project instructions, student grade
+analysis, sales data and employee data.
+
+## 🗂️ Workbook Structure
+
+  ------------------------------------------------------------------------
+             Sheet             Name                  Work Performed
+  ---------------------------- --------------------- ---------------------
+               01              Project Instructions  Reviewed the required
+                                                     topics, tasks and
+                                                     formulas
+
+               02              Students Grade        Student marks,
+                                                     totals, averages,
+                                                     grades and student
+                                                     lookups
+
+               03              Sales Data            Sales amounts,
+                                                     discounts, GST and
+                                                     sales lookups
+
+               04              Employee Data         Employee records,
+                                                     salaries, joining
+                                                     dates and employee
+                                                     lookups
+  ------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+## 🎓 Sheet 02 --- Students Grade
+
+Worked with student records and subject marks.
+
+-   Entered Student ID, student names and subject-wise marks.
+-   Calculated total and average marks.
+-   Assigned grades using nested IF conditions.
+-   Checked whether Math and Science marks met the given condition.
+-   Counted students meeting a marks condition.
+-   Retrieved a student name using VLOOKUP.
+-   Extracted first names from full names.
+-   Converted names to uppercase and lowercase.
+-   Used FILTER to display students whose average was above the selected
+    threshold.
+
+## 💼 Sheet 03 --- Sales Data
+
+Worked with sales records, discounts and GST calculations.
+
+-   Organized sales records by salesperson, amount and date.
+-   Calculated discounts and final prices.
+-   Checked discount eligibility.
+-   Calculated GST at the specified rate.
+-   Calculated total and average sales.
+-   Summed sales using region and product conditions.
+-   Retrieved sales information using lookup formulas.
+-   Found product positions in the sales list.
+-   Used dynamic references and date calculations.
+-   Applied rounding functions to numerical results.
+
+## 👨‍💻 Sheet 04 --- Employee Data
+
+Worked with employee information and salary lookups.
+
+-   Organized employee IDs, names and departments.
+-   Recorded salary and joining-date information.
+-   Worked with years-of-service calculations.
+-   Searched employee information using employee IDs.
+-   Retrieved salary details using VLOOKUP.
+-   Retrieved employee details using INDEX and MATCH.
+
+------------------------------------------------------------------------
+
+## 🧮 Excel Formulas & Functions Practised
+
+  -----------------------------------------------------------------------
+  Category                            Functions
+  ----------------------------------- -----------------------------------
+  Logical                             `IF`, Nested `IF`, `AND`, `OR`
+
+  Conditional calculations            `COUNTIFS`, `SUMIFS`, `AVERAGEIFS`
+
+  Lookup                              `VLOOKUP`, `XLOOKUP`, `HLOOKUP`
+
+  Position & reference                `INDEX`, `MATCH`, `XMATCH`,
+                                      `INDIRECT`, `OFFSET`
+
+  Text                                `LEFT`, `FIND`, `UPPER`, `LOWER`
+
+  Mathematical                        `SUM`, `AVERAGE`, `ROUND`,
+                                      `CEILING`, `FLOOR`
+
+  Data extraction                     `FILTER`
+
+  Date & time                         Date calculations
+
+  Cell references                     Relative and Absolute References
+  -----------------------------------------------------------------------
+
+## 🎯 What I Practised
+
+-   Entering and formatting spreadsheet data.
+-   Using relative and absolute cell references.
+-   Writing formulas and checking their results.
+-   Applying conditions to student and sales data.
+-   Finding specific records with lookup functions.
+-   Working with text, dates and numerical values.
+-   Organizing information across multiple worksheets.
+
+## 📚 Key Learning
+
+This project gave me practical experience in applying Excel formulas to
+different types of datasets. I improved my understanding of
+calculations, conditional logic, lookup functions, text operations and
+data handling in spreadsheets.
+
+------------------------------------------------------------------------
+
+## 👤 Project Author
+
+**Ayush Jivani**
+
+GitHub: [ayushjivani082](https://github.com/ayushjivani082)
+
+------------------------------------------------------------------------
+
+::: {align="center"}
+### ✨ LEARN • PRACTISE • ANALYSE • IMPROVE
+
+*My practical journey with Microsoft Excel and Data Analysis.*
+:::
